@@ -9,7 +9,7 @@ Helix, the shell bar and the lock screen all follow the same palette.
 
 *Dome at night — original artwork, without a desktop overlay. Click any wallpaper to view its full-size image.*
 
-[Wallpapers](#wallpapers) · [Real desktop](#real-desktop) · [Icons](#icons) · [Preview page](#preview-page)
+[Wallpapers](#wallpapers) · [Real desktop](#real-desktop) · [Icons](#icons)
 
 ## Install
 
@@ -34,8 +34,8 @@ Cycle the ten wallpapers with `omarchy theme bg next`.
 | `unlock.png` | Omarchy wordmark in amber, used by the boot decryption screen |
 
 On install, Omarchy keeps every colour file and drops the ones that would run code (`*.lua`, terminal
-configs, `vscode.json`). Deep Field ships none of those: it is colour, icons, wallpapers and the
-preview page.
+configs, `vscode.json`). Deep Field ships none of those: it is colour, icons and wallpapers — no
+script, no page, no build tool.
 
 ### The dock launcher
 
@@ -149,12 +149,13 @@ Errors use `#FF6B7E`, warnings `#F2E06A`, success `#4FD3AE`. Each one is separat
 amber accent so it reads as meaning, not decoration. The active window border is an amber → sky blue
 gradient at 45°, the inactive border `rgba(3d4a6b aa)`.
 
-## Preview page
+## Interactive preview
 
-`preview.html` is a self-contained page (no network dependency) that shows the theme, lets you switch
-between the ten wallpapers, and copies palette hexes. Open it locally in any browser.
+The interactive preview is **not part of this repository**. An Omarchy theme may not ship scripts or
+pages, so the preview page that produced the captures below lives with the build project, outside the
+theme. Installing Deep Field does not need it.
 
-These captures document the interactive preview's interface, not the full-size artwork above.
+These captures document the preview's interface, not the full-size artwork above.
 
 <details>
 <summary>Show the preview page screenshots</summary>
@@ -188,11 +189,11 @@ the theme folder is modified: no keybinding, no font, no animation, no file in `
 
 ## Credits
 
-Created by Erick Fortin ([EFC Informatique](https://efcinfo.com)). The palette, the fourteen icons and
-the preview page are original work; the references behind the art direction are listed in
+Created by Erick Fortin ([EFC Informatique](https://efcinfo.com)). The palette and the fourteen icons
+are original work; the references behind the art direction are listed in
 [`docs/references.md`](docs/references.md) and no third-party artwork was reused.
 
 ## License
 
-Theme files, icons and preview page: MIT (see [LICENSE](LICENSE)).
+Theme files and icons: MIT (see [LICENSE](LICENSE)).
 Wallpapers: CC BY 4.0 — reuse them with attribution.
